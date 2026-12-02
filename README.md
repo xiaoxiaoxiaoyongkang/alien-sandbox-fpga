@@ -2,7 +2,7 @@
 
 **在一块 FPGA 上运行的可破坏地形像素沙盒：沙会坍落，水会流动，岩浆能冷却成桥，也能阻挡追来的爬虫。**
 
-[![Verification](https://github.com/11231233/alien-sandbox-fpga/actions/workflows/verify.yml/badge.svg)](https://github.com/11231233/alien-sandbox-fpga/actions/workflows/verify.yml)
+[![Verification](https://github.com/xiaoxiaoxiaoyongkang/alien-sandbox-fpga/actions/workflows/verify.yml/badge.svg)](https://github.com/xiaoxiaoxiaoyongkang/alien-sandbox-fpga/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 目标平台为 **Minisys / Artix-7 XC7A100T-FGG484-1**，使用 **Verilog RTL + Vivado 2023.2**，输出 **640×480 RGB444 VGA**。游戏规则、材料物理、小怪 AI、计时、绘图和蜂鸣器音效都在 FPGA 内执行；电脑只通过 UART 发送按键、记录和回放输入。设计不依赖软核 CPU 或电脑生成游戏帧。
@@ -91,7 +91,7 @@ LUT 数字采用检查器的逻辑原语口径；物理 Slice LUT 与打包结�
 
 先读[六页中文说明书](游戏说明书.pdf)与[下板步骤](START_HERE.md)。手动 JTAG 下载位流；本板按无可用 Flash 处理，每次上电重新下载。Windows 可运行控制器 EXE；源码方式为：
 
-[公开发行页](https://github.com/11231233/alien-sandbox-fpga/releases)提供包含位流、控制器 EXE、说明书和第三方许可的 board ZIP；Git 仓库保存源码与素材，不提交 EXE、位流或 Vivado 缓存。
+[公开发行页](https://github.com/xiaoxiaoxiaoyongkang/alien-sandbox-fpga/releases)提供包含位流、控制器 EXE、说明书和第三方许可的 board ZIP；Git 仓库保存源码与素材，不提交 EXE、位流或 Vivado 缓存。
 
 ```powershell
 python -m pip install --require-hashes -r requirements-runtime.lock
@@ -105,7 +105,7 @@ python tools/controller.py
 需要 Python、Icarus Verilog（`iverilog` / `vvp` 在 PATH）与 Pillow/pyserial。Windows Python 启用 UTF-8：
 
 ```powershell
-git clone https://github.com/11231233/alien-sandbox-fpga.git
+git clone https://github.com/xiaoxiaoxiaoyongkang/alien-sandbox-fpga.git
 cd alien-sandbox-fpga
 $env:PYTHONUTF8 = '1'
 python -m pip install -r requirements.txt

@@ -32,7 +32,7 @@ def main():
         'bitstream':'build/bitstream/alien_sandbox_v019.bit','bitstream_sha256':proof['artifact_sha256']['bitstream'],
         'source_inputs_sha256':inputs,'controller_executable':{'exe_path':'AlienSandboxController.exe','exe_sha256':proof['artifact_sha256']['controller_exe']},
         'physical_deployment':proof['physical_deployment'],
-        'source_repository':'https://github.com/11231233/alien-sandbox-fpga'}
+        'source_repository':'https://github.com/xiaoxiaoxiaoyongkang/alien-sandbox-fpga'}
     def add_json(name,value):files[name]=(json.dumps(value,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
     add_json('PROJECT_STATE.json',state)
     add_json('ACCEPTANCE.json',{'version':'0.19','offline_verification':{'passed':True,'native':proof['native']},
@@ -40,7 +40,7 @@ def main():
     files['README.md']=('# 异星沙盒 v0.19 公开下板包\n\n'
         '先读游戏说明书.pdf与START_HERE.md。手动JTAG加载build/bitstream/alien_sandbox_v019.bit，运行AlienSandboxController.exe选择实际COM。每次上电重新下载，不写Flash。\n\n'
         'python tools/verify_bundle.py可核对全部文件。代码/自有文档采用MIT，第三方运行库保留原许可，详见THIRD_PARTY_NOTICES.md及vendor/licenses。未包含硬件手册、用户照片或私有会话。\n\n'
-        '源码：https://github.com/11231233/alien-sandbox-fpga 。已反馈下板，完整物理验收仍需逐项记录。\n').encode('utf-8')
+        '源码：https://github.com/xiaoxiaoxiaoyongkang/alien-sandbox-fpga 。已反馈下板，完整物理验收仍需逐项记录。\n').encode('utf-8')
     manifest={n:{'bytes':len(data),'sha256':digest(data)} for n,data in sorted(files.items())}
     add_json('BUNDLE_MANIFEST.json',manifest)
     output=ROOT/'build/public_release';output.mkdir(parents=True,exist_ok=True)
