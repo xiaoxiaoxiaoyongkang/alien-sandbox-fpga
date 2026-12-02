@@ -1,0 +1,3 @@
+read_verilog -sv rtl/as_text_layout.v formal/text_bounds.v
+prep -top text_bounds -flatten
+sat -verify -prove bad 0 -show-inputs

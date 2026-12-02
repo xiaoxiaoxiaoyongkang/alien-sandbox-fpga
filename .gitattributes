@@ -1,0 +1,11 @@
+# Preserve validated RTL/ROM bytes on every platform. Do not normalize them.
+* -text
+*.md text eol=lf
+*.yml text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.png binary
+*.gif binary
+*.pdf binary
+*.wav binary
+*.whl binary

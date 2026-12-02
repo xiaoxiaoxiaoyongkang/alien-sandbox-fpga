@@ -1,0 +1,26 @@
+{
+  "version": "0.19",
+  "files": {
+    "docs/media/scene_b.png": {
+      "sha256": "e3b241e63131b579aa80ba434063e33f06a23b21fb6f11c94273850b0ef47092",
+      "producer_artifact": "build/reports/core_motion/tactical_before.png",
+      "scope": "Production as_core RGB/HS/VS/DE; clock/reset/normal keys only; RTL simulation, not board video"
+    },
+    "docs/media/lava_crawler.gif": {
+      "sha256": "7372f3d4d618cc6061161f57a7d2a77e6fa305dc8db4517a953d78268ef981d3",
+      "producer_artifact": "build/reports/core_motion/lava_crawler.gif",
+      "scope": "Production as_core RGB/HS/VS/DE; clock/reset/normal keys only; RTL simulation, not board video"
+    },
+    "docs/media/unsupported_rock.gif": {
+      "sha256": "ff513e915dad535f97662b29b920f67ffe65366b37fbd5abc1c32e692c2d50ca",
+      "producer_artifact": "build/reports/core_motion/unsupported_rock.gif",
+      "scope": "Production as_core RGB/HS/VS/DE; clock/reset/normal keys only; RTL simulation, not board video"
+    },
+    "docs/media/idle_before_after.gif": {
+      "sha256": "8a6721a917c1991094f474c3e74aefb5b82c55cb658b31a3dc190e918ba9a608",
+      "producer_artifact": "build/reports/core_motion/idle_before_after.gif",
+      "scope": "Production as_core RGB/HS/VS/DE; clock/reset/normal keys only; RTL simulation, not board video"
+    }
+  },
+  "original_core_motion_report_sha256": "63a5480217bb3f7169aff6318fb69f6b11c15c05339b2633a59fbda8ce70457d"
+}

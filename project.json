@@ -1,0 +1,21 @@
+{
+  "version": "0.19",
+  "date": "2026-12-02",
+  "build_stage": null,
+  "world_width": 160,
+  "world_height": 104,
+  "scene_top": 16,
+  "palette_entries": 128,
+  "rom_mode": "native_640x416_packed_background6_rock3",
+  "render_width": 640,
+  "render_height": 480,
+  "actor_frames": 10,
+  "actor_words": 17280,
+  "memory_bank_words": 4096,
+  "pipeline_stages": 3,
+  "limits": {
+    "bram": 96,
+    "lut": 16000,
+    "dsp": 0
+  }
+}

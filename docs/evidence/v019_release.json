@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "version": "0.19",
+  "date": "2026-12-02",
+  "part": "xc7a100tfgg484-1",
+  "vivado": "2023.2",
+  "native": {
+    "evidence_level": "native_routed",
+    "setup_ns": 8.905,
+    "hold_ns": 0.029,
+    "serious_drc": 0,
+    "drc_warnings": 0,
+    "drc_total": 0,
+    "bram_tiles": 91.5,
+    "lut": 9996,
+    "dsp": 0,
+    "resource_ok": 1,
+    "board_tested": false
+  },
+  "verification_groups": {
+    "rtl_functional": 42,
+    "full_frame_capture": 2,
+    "total": 44
+  },
+  "full_frame_reference": {
+    "frames": 24,
+    "pixels": 7372800,
+    "excluded_pixels": 0,
+    "tolerance": 0
+  },
+  "continuous_core_capture": {
+    "frames": 144,
+    "pixels": 44236800,
+    "all_frames_independently_referenced": false
+  },
+  "idle_world_updates_per_layout": 1600,
+  "normal_input_completed_routes": [
+    "A",
+    "B_pond",
+    "B_fire"
+  ],
+  "pressure": {
+    "joint_game_material_actions": 40000,
+    "rule_random_actions": 400000,
+    "mission_scenarios": 864,
+    "simulated_host_connection_generations": 1000
+  },
+  "native_cache_pixels": 532480,
+  "native_seed_words": 33280,
+  "relocated_payload_identical": true,
+  "recipient_full_frame_pixels": 7372800,
+  "recipient_seed_native_replay": {
+    "version": "0.19",
+    "passed": true,
+    "cells_checked": 33280,
+    "netlist_sha256": "e6e57c44daccab05c4c067cfd4f7dcbcedd041037927e358744a9cba4765e725",
+    "hardware_opened": false,
+    "scope": "Recipient replay of routed world initialization bus with driven controls/quiescent external inputs; no resynthesis or whole-SoC/physical claim",
+    "seconds": 25.25
+  },
+  "recipient_exe_checks_passed": true,
+  "artifact_sha256": {
+    "bitstream": "04b77f5aebd4d2f596bd31cde6c40414b55089ca389fd5ef78df7c334a4a1ef3",
+    "controller_exe": "bf1c70a3fe05de96a004d8949744a418da0fbdab466c02834c9ed97feb961564",
+    "manual_pdf": "da4dca8cd437615d08c2c89d6f1704b0bdc2afa9013856e0a10a82c7f764fe40"
+  },
+  "physical_deployment": {
+    "status": "user_reported_programmed",
+    "date": "2026-12-02",
+    "new_measurements_provided": false,
+    "complete_physical_acceptance_passed": false
+  },
+  "provenance": {
+    "build/reports/validation.json": {
+      "sha256": "ed1c29611bec76a57e2b5c8342e6993b23a5c2c9b4f2c6f13266a90a4a2926a6",
+      "passed": true
+    },
+    "build/reports/smoke_validation.json": {
+      "sha256": "7ed89bfc2812447c8325179a13e9c07edd6d0420c06396dad11e010efc7fe0ed",
+      "passed": true
+    },
+    "build/reports/core_motion_validation.json": {
+      "sha256": "63a5480217bb3f7169aff6318fb69f6b11c15c05339b2633a59fbda8ce70457d",
+      "passed": true
+    },
+    "build/reports/physics_idle_validation.json": {
+      "sha256": "f20cc66cc919812514cec40d186973b20c17967a0cdbd067f797670832c9092f",
+      "passed": true
+    },
+    "build/reports/enemy_tactical_validation.json": {
+      "sha256": "b49ebc37628324aa2503f8e123400e6fa946daa3aef03cf1fafdd22e1d593c56",
+      "passed": true
+    },
+    "build/reports/rockfall_input_validation.json": {
+      "sha256": "c7f7a8419054f521e6f90b06265bf444aa152316b9d503f61724c8f310523ab9",
+      "passed": true
+    },
+    "build/reports/playtest_validation.json": {
+      "sha256": "09d901225839ac6d5cf2d3513d6ea8497f2ebf21bd18a4506a158e5106e3a324",
+      "passed": true
+    },
+    "build/reports/joint_pressure_validation.json": {
+      "sha256": "835476001b61267a1b39068acbd6293212f10cdca48ace6434bc143ab6be5768",
+      "passed": true
+    },
+    "build/reports/host_pressure_validation.json": {
+      "sha256": "7d9965d079bde6a6ddcf00f2375693a3b0b9e289ef7675840624a8f09cb69278",
+      "passed": true
+    },
+    "build/reports/expedition_stress_validation.json": {
+      "sha256": "0c5053875f96894710bc6018a5cc20b5e918afdd84c4da60b4fa30fcc520657e",
+      "passed": true
+    },
+    "build/reports/relocation_validation.json": {
+      "sha256": "d3bbb09c0a1c9f8ec5b5a53503065c4fd6df7c330e20afc2a77e609f013c2163",
+      "passed": true
+    },
+    "build/reports/seed_native_validation.json": {
+      "sha256": "2312d014d370a045ec258fa1e32289bc7d5190b13207a76ff9695326e582bda2",
+      "passed": true
+    },
+    "build/reports/synth_cache_replay_validation.json": {
+      "sha256": "bc9fed443b6992342e91e03778bd8b8d9891849709b188b3e97bd8e41d74e64a",
+      "passed": true
+    },
+    "build/reports/manual_validation.json": {
+      "sha256": "c7d76854f975f9f8ad98fc560ce87c86f764e22d9efd86e96ac117f3f4fba621",
+      "passed": true
+    }
+  },
+  "local_delivery_report_sha256": "c4517564c61f39b0ff6864b804aa9ae2af69671dcbde2a2edfa045ff7ac0968e"
+}

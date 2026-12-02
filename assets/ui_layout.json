@@ -1,0 +1,28 @@
+{
+  "width": 640,
+  "height": 480,
+  "scene_top": 32,
+  "scene_bottom": 448,
+  "panel": [
+    48,
+    64,
+    591,
+    431
+  ],
+  "panel_header_y": 80,
+  "panel_action_y": 396,
+  "panel_help1_y": 136,
+  "panel_help2_y": 176,
+  "notice": [
+    216,
+    34,
+    423,
+    55
+  ],
+  "notice_text": [
+    224,
+    38
+  ],
+  "top_text_y": 8,
+  "bottom_text_y": 454
+}

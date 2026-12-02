@@ -1,0 +1,79 @@
+{
+  "firmware_version": "0.18",
+  "evidence_level": "Template: no physical measurements yet",
+  "board_revision": null,
+  "loaded_bit_sha256": null,
+  "tested_at": null,
+  "vga": {
+    "monitor_model": null,
+    "osd_reported_hz": null,
+    "physical_hz_measured": null,
+    "rgb_steps_observed": null,
+    "tearing_flicker_observed": null
+  },
+  "uart": {
+    "port": null,
+    "probe_report": null,
+    "continuous_input_passed": null
+  },
+  "interaction": {
+    "tap_distance_screen_px": null,
+    "input_to_vga_ms": null,
+    "human_playthrough_passed": null
+  },
+  "soak": {
+    "duration_minutes": null,
+    "resets_or_errors": null
+  },
+  "electrical": {
+    "bank35_vcco_v": null,
+    "cfgbvs_v": null,
+    "config_bank_vcco_v": null,
+    "input_voltage_v": null,
+    "input_current_a": null,
+    "temperature_c": null
+  },
+  "flash_boot": {
+    "requested": false,
+    "reason": "User reports no available board Flash; physically unconfirmed"
+  },
+  "version": "0.18",
+  "buzzer": {
+    "pin": "A19",
+    "bank": 16,
+    "documentary_supply_v": 3.3,
+    "measured_v": null,
+    "audibility": null,
+    "volume_notes": null,
+    "mute_pause_reset_verified": null
+  },
+  "expedition": {
+    "cargo_transfer": null,
+    "relay_retry": null,
+    "rescue_capacity": null,
+    "lava_unlock": null,
+    "human_route_playthrough": null
+  },
+  "three_dives": {
+    "first_dive_seconds": null,
+    "second_dive_seconds": null,
+    "evac_seconds": null,
+    "first_run_seconds": null,
+    "water_bridge": null,
+    "sand_support_or_side_route": null,
+    "fire_shortcut_and_retreat": null,
+    "cargo_speeds": null,
+    "single_stroke": null,
+    "rank_badges_best": null,
+    "layout_b": null
+  },
+  "supply_usability": {
+    "station_labels_understood": null,
+    "ship_rejects_first_cargo": null,
+    "base_bank_transfer_and_all_100": null,
+    "camp_empty_cargo_refill": null,
+    "foot_edge_refill": null,
+    "manual_readable": null,
+    "wrong_ship_return_without_reset": null
+  }
+}

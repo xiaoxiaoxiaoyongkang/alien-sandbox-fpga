@@ -1,0 +1,316 @@
+[
+  {
+    "name": "Terraced Cavern",
+    "starter": [
+      42,
+      25,
+      45,
+      28
+    ],
+    "sand_ore": [
+      70,
+      76,
+      73,
+      77
+    ],
+    "water_ore": [
+      149,
+      64,
+      152,
+      65
+    ],
+    "sand_beam": [
+      63,
+      65,
+      78,
+      65
+    ],
+    "sand_patch": [
+      65,
+      63,
+      76,
+      64
+    ],
+    "water_trench": [
+      132,
+      69,
+      143,
+      79
+    ],
+    "water_room": [
+      113,
+      59,
+      158,
+      69
+    ],
+    "fuel_gate": [
+      119,
+      72,
+      122,
+      72
+    ],
+    "fuse": [
+      119,
+      73,
+      119,
+      76
+    ],
+    "ladders": [
+      [
+        98,
+        44,
+        108
+      ],
+      [
+        130,
+        96,
+        154
+      ],
+      [
+        238,
+        130,
+        196
+      ],
+      [
+        218,
+        94,
+        140
+      ]
+    ],
+    "starter_cells": 16,
+    "deep_seams": [
+      8,
+      8
+    ],
+    "bank_goal": 8,
+    "water_trench_columns": [
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "water_ceiling_row": 59,
+    "water_floor_row": 69,
+    "water_blue_cells": [
+      149,
+      64,
+      152,
+      65
+    ],
+    "return_corridor": [
+      86,
+      45,
+      110,
+      52
+    ],
+    "return_ladder_shaft": [
+      107,
+      49,
+      112,
+      86
+    ],
+    "ladder_entry_foothold": [
+      110,
+      71
+    ],
+    "fire_opening_columns": [
+      118,
+      123
+    ],
+    "water_trench_rows": [
+      69,
+      79
+    ],
+    "water_trench_depth_logic_pixels": 22,
+    "sand_beam_row": 65,
+    "sand_cells": 24,
+    "bonded_fuel_gate_cells": 4,
+    "retreat_fuse_cells": 4,
+    "fuel_gate_cells": [
+      [
+        72,
+        119
+      ],
+      [
+        72,
+        120
+      ],
+      [
+        72,
+        121
+      ],
+      [
+        72,
+        122
+      ]
+    ],
+    "relay_unlock": 2,
+    "second_dive_bank": 4,
+    "evacuation_seconds": 90,
+    "mining_yield_cells": 4,
+    "layout": 0
+  },
+  {
+    "name": "Sunken Rift",
+    "starter": [
+      42,
+      25,
+      45,
+      28
+    ],
+    "sand_ore": [
+      122,
+      45,
+      125,
+      46
+    ],
+    "water_ore": [
+      14,
+      64,
+      17,
+      65
+    ],
+    "sand_beam": [
+      115,
+      39,
+      130,
+      39
+    ],
+    "sand_patch": [
+      117,
+      37,
+      128,
+      38
+    ],
+    "water_trench": [
+      28,
+      69,
+      43,
+      79
+    ],
+    "water_room": [
+      6,
+      59,
+      62,
+      69
+    ],
+    "fuel_gate": [
+      96,
+      77,
+      99,
+      77
+    ],
+    "fuse": [
+      96,
+      78,
+      96,
+      81
+    ],
+    "ladders": [
+      [
+        98,
+        44,
+        108
+      ],
+      [
+        118,
+        94,
+        186
+      ],
+      [
+        176,
+        64,
+        106
+      ],
+      [
+        194,
+        96,
+        186
+      ],
+      [
+        288,
+        80,
+        186
+      ]
+    ],
+    "starter_cells": 16,
+    "deep_seams": [
+      8,
+      8
+    ],
+    "bank_goal": 8,
+    "water_trench_columns": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "water_trench_rows": [
+      69,
+      79
+    ],
+    "water_ceiling_row": 59,
+    "water_floor_row": 69,
+    "water_blue_cells": [
+      14,
+      64,
+      17,
+      65
+    ],
+    "water_approach": "from_right",
+    "sand_beam_row": 39,
+    "sand_cells": 24,
+    "heap_region": [
+      6,
+      81,
+      53,
+      94
+    ],
+    "bonded_fuel_gate_cells": 4,
+    "retreat_fuse_cells": 4,
+    "fuel_gate_cells": [
+      [
+        77,
+        96
+      ],
+      [
+        77,
+        97
+      ],
+      [
+        77,
+        98
+      ],
+      [
+        77,
+        99
+      ]
+    ],
+    "layout": 1,
+    "water_trench_depth_logic_pixels": 22,
+    "relay_unlock": 2,
+    "second_dive_bank": 4,
+    "evacuation_seconds": 90,
+    "mining_yield_cells": 4
+  }
+]

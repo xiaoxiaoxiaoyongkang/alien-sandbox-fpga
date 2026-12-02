@@ -1,0 +1,33 @@
+name: Verify source and RTL
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install Icarus and runtime dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog python3-tk
+          python -m pip install -r requirements.txt
+      - name: Verify public source inventory and frozen RTL
+        run: python tools/check_public_source.py
+      - name: Run 25 RTL smoke groups
+        run: python tools/check.py --smoke

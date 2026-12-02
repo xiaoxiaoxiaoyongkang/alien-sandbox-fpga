@@ -1,0 +1,604 @@
+{
+  "version": "0.19",
+  "passed": true,
+  "evidence_level": "RTL simulation; not a physical-board test",
+  "test_counts": {
+    "rtl_functional": 42,
+    "full_frame_capture": 2,
+    "total": 44
+  },
+  "tests": [
+    {
+      "test": "flow",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 192.578
+    },
+    {
+      "test": "enemy_game",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.125
+    },
+    {
+      "test": "enemies",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.234
+    },
+    {
+      "test": "rock_support",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 3.89
+    },
+    {
+      "test": "physics_idle",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 11.484
+    },
+    {
+      "test": "supply",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.422
+    },
+    {
+      "test": "level_identity",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.172
+    },
+    {
+      "test": "rescue",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.156
+    },
+    {
+      "test": "building",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.203
+    },
+    {
+      "test": "dive_rules",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.735
+    },
+    {
+      "test": "dive_world",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 437.89
+    },
+    {
+      "test": "feedback",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.125
+    },
+    {
+      "test": "audio",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 1.609
+    },
+    {
+      "test": "sound_events",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.094
+    },
+    {
+      "test": "mission_markers",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.109
+    },
+    {
+      "test": "expedition",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.203
+    },
+    {
+      "test": "input_safety",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.282
+    },
+    {
+      "test": "campaign",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.171
+    },
+    {
+      "test": "ui_pages",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.094
+    },
+    {
+      "test": "input_replay",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 3.36
+    },
+    {
+      "test": "uart_echo",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 1.078
+    },
+    {
+      "test": "text_bounds",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 10.078
+    },
+    {
+      "test": "game_evidence",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.312
+    },
+    {
+      "test": "game_terminal",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.266
+    },
+    {
+      "test": "material",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.25
+    },
+    {
+      "test": "banked_memory",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 10.297
+    },
+    {
+      "test": "scene_cache",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 18.703
+    },
+    {
+      "test": "world",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 9.11
+    },
+    {
+      "test": "liquids",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 854.562
+    },
+    {
+      "test": "granular",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 37.125
+    },
+    {
+      "test": "pour",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 99.875
+    },
+    {
+      "test": "seed_sand",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 750.0
+    },
+    {
+      "test": "uart",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.172
+    },
+    {
+      "test": "uart_line",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.672
+    },
+    {
+      "test": "game",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.281
+    },
+    {
+      "test": "environment",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.235
+    },
+    {
+      "test": "game_stress",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 19.047
+    },
+    {
+      "test": "top_reset",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 8.984
+    },
+    {
+      "test": "hud",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.203
+    },
+    {
+      "test": "overhead_hp",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.813
+    },
+    {
+      "test": "render_fx",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 1.125
+    },
+    {
+      "test": "liquid_surface",
+      "kind": "rtl_functional",
+      "passed": true,
+      "seconds": 0.937
+    },
+    {
+      "test": "capture",
+      "kind": "full_frame_capture",
+      "passed": true,
+      "seconds": 228.75
+    },
+    {
+      "test": "visual_frames",
+      "kind": "full_frame_capture",
+      "passed": true,
+      "seconds": 214.562
+    }
+  ],
+  "captures": {
+    "title": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 27438,
+        "overhead_hp_pixels": 0,
+        "color_tolerance": 0,
+        "world_snapshot": "title_world.hex"
+      }
+    },
+    "play": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4836,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "play_world.hex"
+      }
+    },
+    "physics": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4836,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "physics_world.hex"
+      }
+    },
+    "fixture_paused": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 26163,
+        "overhead_hp_pixels": 0,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_paused_world.hex"
+      }
+    },
+    "fixture_failed": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 9389,
+        "overhead_hp_pixels": 0,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_failed_world.hex"
+      }
+    },
+    "fixture_won": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 10370,
+        "overhead_hp_pixels": 0,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_won_world.hex"
+      }
+    },
+    "fixture_hurt": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4880,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_hurt_world.hex"
+      }
+    },
+    "fixture_mined": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4876,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_mined_world.hex"
+      }
+    },
+    "fixture_spill": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4872,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_spill_world.hex"
+      }
+    },
+    "fixture_low": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 6064,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_low_world.hex"
+      }
+    },
+    "fixture_loading": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4049,
+        "overhead_hp_pixels": 0,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_loading_world.hex"
+      }
+    },
+    "fixture_relay": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 6004,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_relay_world.hex"
+      }
+    },
+    "fixture_recovery": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 5432,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_recovery_world.hex"
+      }
+    },
+    "fixture_evac": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 6360,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_evac_world.hex"
+      }
+    },
+    "fixture_dig": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4876,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_dig_world.hex"
+      }
+    },
+    "fixture_variant": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4940,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_variant_world.hex"
+      }
+    },
+    "fixture_badges": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 10542,
+        "overhead_hp_pixels": 0,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_badges_world.hex"
+      }
+    },
+    "fixture_map_a": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4836,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_map_a_world.hex"
+      }
+    },
+    "fixture_map_b": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 4844,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_map_b_world.hex"
+      }
+    },
+    "fixture_ship_cargo": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 5640,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_ship_cargo_world.hex"
+      }
+    },
+    "fixture_refilled": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 6172,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_refilled_world.hex"
+      }
+    },
+    "fixture_crawlers": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 5388,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_crawlers_world.hex"
+      }
+    },
+    "fixture_enemy_hit": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 5388,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_enemy_hit_world.hex"
+      }
+    },
+    "fixture_lava_kill": {
+      "pixels": 307200,
+      "native_reference": {
+        "pixels": 307200,
+        "excluded_pixels": 0,
+        "text_ink_pixels": 5388,
+        "overhead_hp_pixels": 168,
+        "color_tolerance": 0,
+        "world_snapshot": "fixture_lava_kill_world.hex"
+      }
+    }
+  },
+  "verification_sha256": {
+    "tests/tb_audio.sv": "f35785442857977692aa24693e64c5823465c0a5aa2415c05342003b4ae16c21",
+    "tests/tb_banked_memory.sv": "9c920abe8c516daae12e44d4b41d671605aa71e83c6f4dcf9466fbee1ea1cff7",
+    "tests/tb_building.sv": "14607a3b891e28d45745a2d8bc4052d4cd38b6edf7128fcb1f3dcbef63f7068a",
+    "tests/tb_campaign.sv": "4a8ac09deaff81d8c3c1abeb695ab806e388d0ece5e0fbb74f97485b30ed4f3f",
+    "tests/tb_capture.sv": "af2e353660ebd885091cc522106ad3a80f66e6663b188346b0b7b9e1d8ad97e0",
+    "tests/tb_dive_rules.sv": "30e19d9cad61a11a883a5569aa3aeec9224270301f8e952d5aad2581aacd56a5",
+    "tests/tb_dive_world.sv": "f7853eb38fe46756eddd402fd33f610dd1815ae54951b8441f5b50b7cb34c4db",
+    "tests/tb_enemies.sv": "8d6ef75dc26aaee22e8a8cae4280ddf8926dd806eeedfb1eafc02f352d5423b4",
+    "tests/tb_enemy_game.sv": "2827f5bcffceade47df02691bf55737ef7dae5fc23ddc37248f27a95da1a954d",
+    "tests/tb_environment.sv": "74a448d25a1ded24eeb9562c55e90e77dda9a373e469e83c7a7406e54a551e58",
+    "tests/tb_expedition.sv": "afa0a929adf74808e972fb14bed686ed6d42157c12a5446054bd9906c98fee33",
+    "tests/tb_feedback.sv": "3b2b3540a612d2eeb7e6783334eab1c7c1d07cdf307c2837682a392da2581ac9",
+    "tests/tb_flow.sv": "df58641cefff1b627ba4f0a8b48f1abda47739d70efd0c9d8b6bb7057af13f0b",
+    "tests/tb_game.sv": "38283fac9b11b2ab3fbf6ff8dd8f806b559f05dd0591050e5718e2c43adc3975",
+    "tests/tb_game_evidence.sv": "722878eb71dbd71927e8d57d0e8132f6cf39a4281f9225bd5e228cb1d16dac88",
+    "tests/tb_game_stress.sv": "abb01ab87440c9c124d18ed6e033eada5466f40ea269955afbcfdaecdebf393c",
+    "tests/tb_game_terminal.sv": "de798a3544de5e0e0603c74ee21206c0f3fb3b299679b35a9abb0a14d6bc33b1",
+    "tests/tb_granular.sv": "2acee2b75ab641a8ef98fc76e35108d922accc82294037f2e65fe12b0d7bc010",
+    "tests/tb_hud.sv": "0a96cdb6c6c55cbff43b7c18acf3f489943e509f80e9b6d297395d5f6d04a655",
+    "tests/tb_input_replay.sv": "6b1d0a011ad3d58e9049900c12d8b5b7e4aac313cb17050949e3103b8c2222ea",
+    "tests/tb_input_safety.sv": "56e79777353befe200aebbfa78e9cccdeab4bf219207c35a274667807075bf86",
+    "tests/tb_level_identity.sv": "8d2b3ba1b3779514946d5f7c82b2273c90355c069e8cff531e69fd27dde01983",
+    "tests/tb_liquid_motion.sv": "cd491f25a52db7d8f980423913fe4108c4040e74bd1414a6d46f2884ad9fa48c",
+    "tests/tb_liquid_surface.sv": "5670c05cb934bf41e020a51a203cb40586aaee6e0570bd62c85ac914fe79ad59",
+    "tests/tb_liquids.sv": "8f0544869ee0bbd458739b062105e190a9da2b95f33c08456f59382f8024e880",
+    "tests/tb_material.sv": "669489653efc42e6614a9829c72a84a20c54bcce0c300d05eafe5d82c1b3e51e",
+    "tests/tb_mission_markers.sv": "31e3cbc8962eb09da606d61746012143a7da253c6692983d47875ba642a79947",
+    "tests/tb_overhead_hp.sv": "f2a164d8921cf5e25161f0772574d434c4023b189957b13cf5b38f19ef474162",
+    "tests/tb_physics_idle.sv": "c96cf5cdd9d8081f56e6ef95b98bb85b1114092923759fec99516326e10dc627",
+    "tests/tb_pour.sv": "ed098d79e5eef3eb1ac61f8fc8a738c53ce14b705c6c26224f6ca2e430f605cf",
+    "tests/tb_render_fx.sv": "85da6467723f28c3f91501704f60a74e191daff8a1c23c3de0d39edde26f0e0a",
+    "tests/tb_rescue.sv": "7be765f829a886ca850aa3d6c9a2af18504d44fc916a55cf2041a136b68bcef7",
+    "tests/tb_rock_support.sv": "5a68c167cdf64ad375cec646035c67c7942002da6bb045cda491fa26b2eca793",
+    "tests/tb_scene_cache.sv": "19e714e652595f32e7be4a677724d9b2e6351cde1c7be1dc4c3ae14cfffe279d",
+    "tests/tb_seed_sand.sv": "a718fe59f8b580af16caac88f6b3980e345eb6ba7f26a02b84df9bb05d847aba",
+    "tests/tb_settle_seed.sv": "3724c2e055f4e788982e1ece9740efb35d7f982588fd514471604cc38c0be16d",
+    "tests/tb_sound_events.sv": "630b7f99918a4df2b74892a27bb6230c3cd1ce22105b02019eaba0def05d03c8",
+    "tests/tb_supply.sv": "6df9a98d41d8d93e48f8ee2c59caa18be4b0c436e6faeb764d718408946e26b9",
+    "tests/tb_text_bounds.sv": "0dba8125e1f4ca8917cbdd606a974261be541673f128695af00858f52a5266bd",
+    "tests/tb_top_reset.sv": "5fc666e307772cba76a9b60ee87141460590741fa8729b5a663261021b50877d",
+    "tests/tb_uart.sv": "768a979f560fc711ceb2c1a19848a669ce8b9461148fcae9928a1438f3216680",
+    "tests/tb_uart_echo.sv": "dc9b3e1f230f0e6f7cc6b972ba4eeae88cac86862015244a04cbc704bf85abd6",
+    "tests/tb_uart_line.sv": "4a087475792a00847462797139f42cf91aec6e9794563648ef8039c33bcffafe",
+    "tests/tb_ui_pages.sv": "707e6bd0440bead98b10bae84cc24bac8df6dfcce7724d9827d6349c80a5e7cb",
+    "tests/tb_visual_frames.sv": "131421197907e40dd9a1c29bb52445847f2612fccf1c930e964a808225cb52bf",
+    "tests/tb_world.sv": "7c867d95789aa58b50b559d3e9b71c01f64cd342512f26506747e2cb24f84b8d",
+    "tools/check.py": "9de0eaa079653a53a61f379298e39e749a91fd7226b3669123bace1050b2cf03",
+    "tools/check_reference_guard.py": "ea8ba9272498c5d494a63d89732548bc68a42d9ea05ec5636021eaa385446944",
+    "tools/check_visual_review.py": "bbbc016242e0e15ff0f485eded8bd1662cdcf6f72d93c113fe51f45835f1c240",
+    "tools/compare_visuals.py": "be314d7318c40e1cdb8e39f54d3ae85a13f211debbc6b0fdf1282a84d270ed1e",
+    "tools/enemy_reference.py": "9d4ae84492f105b95d1e025a6cc8c1fbfa4cabbb385936a3b35c3e18592d14bd",
+    "tools/feedback_reference.py": "eea9b84ba31af454838ca001f7c825228b99c1dcc1640316dc52098b8cd7085a",
+    "tools/liquid_reference.py": "9f2d388fd103c7914b06d4f6bdcf2069d4f73f457e1751355e386d3e88a80325",
+    "tools/mission_layouts.py": "d18d95ba62bf29955a6656bbadc6480d7249fa08a1ed48456f5519da06d96801",
+    "tools/mission_reference.py": "9beffc4f0db9ea6f5a9bb56ad4fb3b01777d0b1a4475699c49a132f2328e852b",
+    "tools/prepare_visual_states.py": "658a8aed5311f82987adf119ed28139cdd264d220b224c9106db9eaf9e36ab05",
+    "tools/reference_native.py": "bb696d2fa851714ce1c46fcf6fc6b9daca7bff60945220c73dc778797524127c",
+    "tools/ui_reference.py": "638173b409493134b786b67d39b4b67e239b393b7b5daafbf5f9d8b66d716dfa"
+  },
+  "original_report_sha256": "ed1c29611bec76a57e2b5c8342e6993b23a5c2c9b4f2c6f13266a90a4a2926a6",
+  "note": "Public summary; compiler log bodies omitted. Not a physical-board or whole-SoC equivalence claim."
+}

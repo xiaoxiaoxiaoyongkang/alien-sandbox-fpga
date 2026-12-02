@@ -1,0 +1,47 @@
+{
+  "version": "0.14",
+  "groups": {
+    "scene/play": {
+      "image": "build/reports/play_640x480.png",
+      "type": "scene",
+      "mae_limit": 0.04,
+      "ssim_limit": 0.96
+    },
+    "ui/title": {
+      "image": "build/reports/title_640x480.png",
+      "type": "ui",
+      "mode": "title",
+      "pixel_tolerance": 0
+    },
+    "ui/paused": {
+      "image": "build/reports/fixture_paused_640x480.png",
+      "type": "ui",
+      "mode": "paused",
+      "pixel_tolerance": 0
+    },
+    "ui/failed": {
+      "image": "build/reports/fixture_failed_640x480.png",
+      "type": "ui",
+      "mode": "failed",
+      "pixel_tolerance": 0
+    },
+    "ui/won": {
+      "image": "build/reports/fixture_won_640x480.png",
+      "type": "ui",
+      "mode": "won",
+      "pixel_tolerance": 0
+    },
+    "scene/relay": {
+      "image": "build/reports/fixture_relay_640x480.png",
+      "type": "scene",
+      "mae_limit": 0.04,
+      "ssim_limit": 0.96
+    },
+    "scene/recovery": {
+      "image": "build/reports/fixture_recovery_640x480.png",
+      "type": "scene",
+      "mae_limit": 0.04,
+      "ssim_limit": 0.96
+    }
+  }
+}
