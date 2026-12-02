@@ -37,6 +37,8 @@ def main():
                     resolved=(path.parent/target).resolve()
                     assert resolved==ROOT or ROOT in resolved.parents,('Escaping link',name,target)
                     assert resolved.exists(),('Broken local link',name,target)
+                    relative=resolved.relative_to(ROOT).as_posix()
+                    assert relative=='.' or relative in files or any(n.startswith(relative+'/') for n in files),('Unpublished link target',name,target)
     evidence=ROOT/'docs/evidence'
     inputs=json.loads((evidence/'v019_source_inputs.json').read_text(encoding='utf-8'))
     for name,digest in inputs.items():
