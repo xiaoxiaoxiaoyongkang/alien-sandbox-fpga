@@ -16,7 +16,8 @@ def main():
         'scripts/start_controller.ps1','tools/controller.py','tools/controller_support.py',
         'tools/watch_usb.ps1','tools/summarize_session.py','tools/verify_bundle.py','assets/bgm.wav']
     names += ['docs/'+n+'.md' for n in ['GAMEPLAY','KNOWN_ISSUES','BOARD_ACCEPTANCE','BUZZER',
-        'SERIAL_RECOVERY','INPUT_REPLAY','HARDWARE','ACCEPTANCE_V019']]
+        'SERIAL_RECOVERY','INPUT_REPLAY','HARDWARE','ACCEPTANCE_V019','PLAYTEST_V019']]
+    names += [p.relative_to(ROOT).as_posix() for p in (ROOT/'constraints').glob('*.xdc')]
     names += [p.relative_to(ROOT).as_posix() for p in (ROOT/'vendor').rglob('*') if p.is_file()]
     for name in names:files[name]=(ROOT/name).read_bytes()
     binaries={'build/bitstream/alien_sandbox_v019.bit':('build/bitstream/alien_sandbox_v019.bit','bitstream'),
